@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>RedoLog</title>
+<link rel="stylesheet" href="popup.css">
+</head>
+<body>
+<header>
+  <h1>RedoLog</h1>
+  <p id="summary" class="muted"></p>
+</header>
+<nav role="tablist">
+  <button role="tab" data-tab="due" class="tab active">Due today</button>
+  <button role="tab" data-tab="weeks" class="tab">By week</button>
+  <button role="tab" data-tab="all" class="tab">All</button>
+</nav>
+<main id="list"></main>
+<footer>
+  <button id="export-csv" class="btn">Export CSV</button>
+  <button id="export-json" class="btn">Backup</button>
+  <label class="btn file">Restore<input id="import-json" type="file" accept="application/json"></label>
+</footer>
+<script src="shared.js"></script>
+<script src="popup.js"></script>
+</body>
+</html>
